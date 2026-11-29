@@ -1,6 +1,6 @@
 {
- "versao": "2026.11.28-1",
+ "versao": "2026.11.29-1",
  "pacote": "importpro.zip",
- "sha256": "93a6a0518dbf61aa33b14fda24cf5f4cd5573580e52f565b6fafef753abbbf2c",
- "notas": "Peugeot 3008 e 5008: com um motor escolhido, os anúncios que escrevem o motor sem a potência (\"1.2 PureTech\", \"1.5 BlueHDi\", \"1.6 Hybrid\") passam a ser reconhecidos; no 3008 há um motor novo para escolher (1.2 Hybrid, o híbrido do modelo de 2024)."
+ "sha256": "f898d863666b81a31884633916ec70ef7e9b9c572b21ec2688ce754a4fa61fb1",
+ "notas": "Mercedes Classe A: motor novo para escolher, o A 160 d (gasóleo de 95 cv). Antes, com um motor escolhido, estes anúncios ficavam de fora ou eram contados como A 160 a gasolina."
 }
