@@ -1,6 +1,6 @@
 {
- "versao": "2026.11.30-2",
+ "versao": "2026.12.01-1",
  "pacote": "importpro.zip",
- "sha256": "5bfe3616ab90377ed7043bb8958a329d279a4482a8e3f35ad718ae270349aacd",
- "notas": "Volkswagen Golf: motores novos para escolher (1.0 eTSI, eHybrid plug-in e 1.5 TGI a gás natural) e o Golf R passa a ser reconhecido quando o anúncio diz \"2.0 TSI R\". Antes, com um motor escolhido, estes anúncios ficavam de fora."
+ "sha256": "9cd2e365ca21b793f941707d2de68b871d28b149f5c1bd18bcb568ace67ecd4d",
+ "notas": "Toyota Corolla: os híbridos anunciados lá fora como \"1.8h\", \"125H\" ou \"140H\" e os \"1.2 Turbo\" passam a ser reconhecidos quando se escolhe o motor, e há dois motores novos para escolher (1.5 e 1.6 a gasolina). Antes, com um motor escolhido, estes anúncios ficavam de fora."
 }
