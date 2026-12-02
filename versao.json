@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.01-1",
+ "versao": "2026.12.02-1",
  "pacote": "importpro.zip",
- "sha256": "9cd2e365ca21b793f941707d2de68b871d28b149f5c1bd18bcb568ace67ecd4d",
- "notas": "Toyota Corolla: os híbridos anunciados lá fora como \"1.8h\", \"125H\" ou \"140H\" e os \"1.2 Turbo\" passam a ser reconhecidos quando se escolhe o motor, e há dois motores novos para escolher (1.5 e 1.6 a gasolina). Antes, com um motor escolhido, estes anúncios ficavam de fora."
+ "sha256": "7c279640f9300790962c3f338abcb0702bf0fd36771ddb4d3eb7500349c2f038",
+ "notas": "Renault Clio: o equipamento \"RS Line\" deixa de ser confundido com o motor desportivo R.S. (também no Megane), e há motores novos para escolher (1.0 TCe, 0.9 TCe, SCe, 1.5 dCi e Bi-Fuel a GPL). Antes, com um motor escolhido, quase todos os Clio portugueses ficavam de fora porque o anúncio não traz a potência no título."
 }
