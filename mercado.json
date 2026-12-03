@@ -1,13 +1,13 @@
 {
- "atualizado": "2026-11-28",
- "edicao": "Dados da ACAP e do Standvirtual até outubro de 2026 (modelos mais procurados: 1.º semestre)",
+ "atualizado": "2026-12-03",
+ "edicao": "Dados da ACAP até novembro de 2026 e do Standvirtual até outubro de 2026 (modelos mais procurados: 1.º semestre)",
  "titulo": "Mercedes Classe E é o usado mais procurado em Portugal, com o Tesla Model 3 em terceiro",
  "lede": "No 1.º semestre de 2026 a procura por elétricos usados subiu 68,7% e o gasóleo perdeu terreno. Em outubro os elétricos foram o motor mais importado (32,8%) e os usados demoraram mais a vender.",
  "numeros": [
   [
    "Carros novos vendidos em 2026",
-   "205 507",
-   "de janeiro a outubro, mais 9,5% do que em 2025"
+   "223 922",
+   "de janeiro a novembro, mais 9,7% do que em 2025"
   ],
   [
    "Preço médio de um usado num stand",
@@ -21,8 +21,8 @@
   ],
   [
    "Elétricos nas vendas de novos",
-   "30,3%",
-   "de janeiro a outubro; eram 23,2% em 2025"
+   "31,5%",
+   "de janeiro a novembro; eram 23,2% em 2025"
   ],
   [
    "Usados importados",
@@ -77,27 +77,27 @@
    3316
   ]
  ],
- "vendInfo": "Ligeiros de passageiros novos matriculados de janeiro a outubro de 2026 (ACAP). Em outubro os mais vendidos foram o Dacia Sandero (490), o Dacia Duster (430) e o Peugeot 2008 (421).",
+ "vendInfo": "Ligeiros de passageiros novos matriculados de janeiro a outubro de 2026 (ACAP; a lista completa até novembro ainda não foi publicada). Em novembro os mais vendidos foram o Tesla Model 3 (674), o Dacia Sandero (587) e o Tesla Model Y (559); no acumulado até novembro o Tesla Model 3 passou a 1.º (6 793).",
  "grafA": [
   {
    "t": "Vendas de carros novos por energia",
-   "s": "% das matrículas de janeiro a outubro de 2026",
+   "s": "% das matrículas de janeiro a novembro de 2026",
    "un": "%",
    "d": [
     [
      "Híbridos e outras alternativas",
-     47.2
+     46.8
     ],
     [
      "Elétricos",
-     30.3
+     31.5
     ],
     [
      "Só gasolina ou gasóleo",
-     22.5
+     21.7
     ]
    ],
-   "n": "A ACAP publica os elétricos (30,3%) e o total de energias alternativas (77,5%); as outras duas barras são a diferença."
+   "n": "A ACAP publica os elétricos (31,5%) e o total de energias alternativas (78,3%); \"Híbridos e outras alternativas\" é a diferença. Gasolina 18,3% e gasóleo 3,4%."
   },
   {
    "t": "O peso dos elétricos está a subir depressa",
@@ -109,12 +109,12 @@
      23.2
     ],
     [
-     "Janeiro a outubro de 2026",
-     30.3
+     "Janeiro a novembro de 2026",
+     31.5
     ],
     [
-     "Só outubro de 2026",
-     44.9
+     "Só novembro de 2026",
+     45.4
     ]
    ],
    "n": "Em setembro foram 47,7%, o máximo até agora."
@@ -223,7 +223,7 @@
   }
  ],
  "leituras": [
-  "Nos novos, o mercado já é dos elétricos e dos híbridos: só 22,5% dos carros vendidos em 2026 são apenas a gasolina ou a gasóleo.",
+  "Nos novos, o mercado já é dos elétricos e dos híbridos: só 21,7% dos carros vendidos em 2026 (até novembro) são apenas a gasolina ou a gasóleo.",
   "Nos usados a mudança vai mais devagar. O gasóleo ainda é o mais procurado, mas os elétricos são os que mais crescem e há menos à venda do que gente a procurar.",
   "Os carros até 15 000 € são os mais procurados e os que mais faltam: em janeiro a oferta nessa gama caiu 10%, enquanto acima de 30 000 € subiu 3%.",
   "Em outubro a procura por usados caiu cerca de 10% face a 2025 e a oferta cerca de 5%. Os carros estão a demorar mais a vender em todas as gamas de preço: convém comprar com margem para esperar.",
@@ -232,6 +232,10 @@
   "As marcas chinesas já são 2,5% da procura de usados (1,3% há um ano), mas só 1,52% dos carros à venda: há poucos para tanto interesse."
  ],
  "fontes": [
+  [
+   "ACAP, matrículas até novembro de 2026 (via Executive Digest)",
+   "https://executivedigest.sapo.pt/eletricos-conquistam-454-do-mercado-automovel-portugues-em-novembro-tesla-model-3-e-o-carro-mais-vendido-do-ano/"
+  ],
   [
    "ACAP, matrículas até outubro de 2026 (via 4gnews)",
    "https://4gnews.pt/peugeot-vs-tesla-disputa-pelo-carro-mais-vendido-em-portugal-esta-renhida/"
