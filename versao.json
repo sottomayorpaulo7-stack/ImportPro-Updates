@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.02-1",
+ "versao": "2026.12.03-1",
  "pacote": "importpro.zip",
- "sha256": "7c279640f9300790962c3f338abcb0702bf0fd36771ddb4d3eb7500349c2f038",
- "notas": "Renault Clio: o equipamento \"RS Line\" deixa de ser confundido com o motor desportivo R.S. (também no Megane), e há motores novos para escolher (1.0 TCe, 0.9 TCe, SCe, 1.5 dCi e Bi-Fuel a GPL). Antes, com um motor escolhido, quase todos os Clio portugueses ficavam de fora porque o anúncio não traz a potência no título."
+ "sha256": "99bcc76c3ce7d6661bade62c52372e7721de444dc16a2f6b3f623d17f79f07c0",
+ "notas": "Tesla Model 3: os anúncios portugueses escritos \"Tração Traseira\" passam a contar como a versão de entrada (Standard / RWD) e os \"Long Range AWD Dual Motor Performance\" contam só como Performance. Antes, com a versão escolhida, 30 dos 160 Model 3 portugueses ficavam de fora e 5 Performance entravam nos Long Range."
 }
