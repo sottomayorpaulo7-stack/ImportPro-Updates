@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.03-1",
+ "versao": "2026.12.05-1",
  "pacote": "importpro.zip",
- "sha256": "99bcc76c3ce7d6661bade62c52372e7721de444dc16a2f6b3f623d17f79f07c0",
- "notas": "Tesla Model 3: os anúncios portugueses escritos \"Tração Traseira\" passam a contar como a versão de entrada (Standard / RWD) e os \"Long Range AWD Dual Motor Performance\" contam só como Performance. Antes, com a versão escolhida, 30 dos 160 Model 3 portugueses ficavam de fora e 5 Performance entravam nos Long Range."
+ "sha256": "688f764b4cbef52bae1146ccabfa891cb2ba5bfa211f2bbb1d3d380cbe09a52f",
+ "notas": "Mercedes Classe C: novo motor C 180 d (gasóleo de 122 cv); as carrinhas escritas à alemã (\"C 180 T d\") passam a contar como gasóleo e não como gasolina; os anúncios portugueses escritos só \"C 220\" contam como C 220 d. Antes, com o motor escolhido, estes anúncios ficavam de fora ou no motor errado."
 }
