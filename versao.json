@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.05-1",
+ "versao": "2026.12.06-1",
  "pacote": "importpro.zip",
- "sha256": "688f764b4cbef52bae1146ccabfa891cb2ba5bfa211f2bbb1d3d380cbe09a52f",
- "notas": "Mercedes Classe C: novo motor C 180 d (gasóleo de 122 cv); as carrinhas escritas à alemã (\"C 180 T d\") passam a contar como gasóleo e não como gasolina; os anúncios portugueses escritos só \"C 220\" contam como C 220 d. Antes, com o motor escolhido, estes anúncios ficavam de fora ou no motor errado."
+ "sha256": "76881dd16afe9a8c1973e8b8e50bee1310975d172d0f57552daa108e5b6ceffc",
+ "notas": "Acidentes: os danos escritos em neerlandês nos anúncios da Holanda e da Bélgica (\"Frontschade\", \"achterschade\", \"met schade\"…) passam a ser reconhecidos. Antes, um carro com o acidente dito só assim no título aparecia sem sinais de acidente."
 }
