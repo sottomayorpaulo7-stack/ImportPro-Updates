@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.06-1",
+ "versao": "2026.12.07-1",
  "pacote": "importpro.zip",
- "sha256": "76881dd16afe9a8c1973e8b8e50bee1310975d172d0f57552daa108e5b6ceffc",
- "notas": "Acidentes: os danos escritos em neerlandês nos anúncios da Holanda e da Bélgica (\"Frontschade\", \"achterschade\", \"met schade\"…) passam a ser reconhecidos. Antes, um carro com o acidente dito só assim no título aparecia sem sinais de acidente."
+ "sha256": "cf13aae6dda22d07b0a20e8bba77a289b118e7d9e9d7f61675fd63835d59b927",
+ "notas": "Toyota Yaris: o motor 1.0 escrito de outras maneiras nos anúncios estrangeiros (\"1.0i VVT-i\", \"1.0 Comfort\", \"1.0 Active\") passa a ser reconhecido quando se escolhe o motor 1.0 VVT-i. Antes, a maior parte desses anúncios ficava de fora da pesquisa."
 }
