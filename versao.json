@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.09-1",
+ "versao": "2026.12.11-1",
  "pacote": "importpro.zip",
- "sha256": "4339da444a70fb74d3907cb4d8cdb99defdf128d64857dcd71927225b8656dd0",
- "notas": "BMW plug-in escritos com espaços nos anúncios estrangeiros (\"xDrive 25 e\", \"225 xe\") passam a ser reconhecidos como plug-in (antes ficavam como híbridos simples e o ISV saía mais alto). Anúncios italianos com avaria de motor escrita no título (\"motore rumoroso\") passam a levar o aviso de dano."
+ "sha256": "d747c5f34a7a407475738ced1c1efa7e5b3ac08a88b53474d7a047a20763bf50",
+ "notas": "Anúncios alemães e austríacos com \"Bastler\" no título (carro vendido para arranjar ou para exportação, sem garantia) passam a levar o aviso de dano."
 }
