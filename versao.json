@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.11-1",
+ "versao": "2026.12.12-1",
  "pacote": "importpro.zip",
- "sha256": "d747c5f34a7a407475738ced1c1efa7e5b3ac08a88b53474d7a047a20763bf50",
- "notas": "Anúncios alemães e austríacos com \"Bastler\" no título (carro vendido para arranjar ou para exportação, sem garantia) passam a levar o aviso de dano."
+ "sha256": "9c3af3408e1fdf54eec8355c24df2e2e73bf5e180aa43af8cbb1a0a31a0275fe",
+ "notas": "Classe A: os anúncios portugueses escritos \"A 180 Limousine d\", \"A 200 Limousine d\" e \"A 250 Limousine e\" passam a contar como gasóleo e plug-in (antes contavam como gasolina); anúncios franceses com o número do motor repetido (\"A 200\" + \"200 d\") passam a ser lidos como gasóleo."
 }
