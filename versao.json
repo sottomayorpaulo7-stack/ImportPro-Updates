@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.12-1",
+ "versao": "2026.12.13-1",
  "pacote": "importpro.zip",
- "sha256": "9c3af3408e1fdf54eec8355c24df2e2e73bf5e180aa43af8cbb1a0a31a0275fe",
- "notas": "Classe A: os anúncios portugueses escritos \"A 180 Limousine d\", \"A 200 Limousine d\" e \"A 250 Limousine e\" passam a contar como gasóleo e plug-in (antes contavam como gasolina); anúncios franceses com o número do motor repetido (\"A 200\" + \"200 d\") passam a ser lidos como gasóleo."
+ "sha256": "07975454e0f664967d059ea508a4d81918ddc30cf98a8682ed4e465bbae53a1f",
+ "notas": "Golf: os Golf R portugueses escritos \"2.0 TSI OPF 4Motion DSG R\" passam a ser reconhecidos quando se escolhe o motor Golf R (antes ficavam de fora)."
 }
