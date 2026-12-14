@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.13-1",
+ "versao": "2026.12.14-1",
  "pacote": "importpro.zip",
- "sha256": "07975454e0f664967d059ea508a4d81918ddc30cf98a8682ed4e465bbae53a1f",
- "notas": "Golf: os Golf R portugueses escritos \"2.0 TSI OPF 4Motion DSG R\" passam a ser reconhecidos quando se escolhe o motor Golf R (antes ficavam de fora)."
+ "sha256": "09f42bd02b2b639c5d5d27ecbdb22cd8142338d087ee0212eda6aff8d34a4552",
+ "notas": "Toyota Corolla: os anúncios alemães escritos \"1.2 Comfort\" e \"1.2 Team D\" e os franceses \"Hybride 122h\" passam a ser reconhecidos quando se escolhe o motor (antes ficavam de fora)."
 }
