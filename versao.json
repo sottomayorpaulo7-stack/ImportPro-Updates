@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.14-1",
+ "versao": "2026.12.15-1",
  "pacote": "importpro.zip",
- "sha256": "09f42bd02b2b639c5d5d27ecbdb22cd8142338d087ee0212eda6aff8d34a4552",
- "notas": "Toyota Corolla: os anúncios alemães escritos \"1.2 Comfort\" e \"1.2 Team D\" e os franceses \"Hybride 122h\" passam a ser reconhecidos quando se escolhe o motor (antes ficavam de fora)."
+ "sha256": "5cb88c1b4c9a3d570a45a36227aee684226dd87132f2ead2a9d90d9ea8bca427",
+ "notas": "Renault Clio e Megane: os anúncios \"TCe 90 R.S. LINE\" (nível de equipamento) deixam de contar como o motor R.S. quando se escolhe o motor. Anúncios holandeses com \"lakschade\" (pintura estragada) no título passam a mostrar essa nota."
 }
