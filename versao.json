@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.15-1",
+ "versao": "2026.12.16-1",
  "pacote": "importpro.zip",
- "sha256": "5cb88c1b4c9a3d570a45a36227aee684226dd87132f2ead2a9d90d9ea8bca427",
- "notas": "Renault Clio e Megane: os anúncios \"TCe 90 R.S. LINE\" (nível de equipamento) deixam de contar como o motor R.S. quando se escolhe o motor. Anúncios holandeses com \"lakschade\" (pintura estragada) no título passam a mostrar essa nota."
+ "sha256": "bda9198534f711be400767ac4e95b6362f3c0f63b5c0ea60f6a6c8b30dcbb27e",
+ "notas": "Anúncios holandeses de carros elétricos com \"snel laden niet mogelijk\" (o carregamento rápido não funciona) no título passam a mostrar essa nota."
 }
