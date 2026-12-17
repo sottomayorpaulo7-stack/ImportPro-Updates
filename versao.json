@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.16-1",
+ "versao": "2026.12.17-1",
  "pacote": "importpro.zip",
- "sha256": "bda9198534f711be400767ac4e95b6362f3c0f63b5c0ea60f6a6c8b30dcbb27e",
- "notas": "Anúncios holandeses de carros elétricos com \"snel laden niet mogelijk\" (o carregamento rápido não funciona) no título passam a mostrar essa nota."
+ "sha256": "a565c832a4a727d08bb4869b9dc585609674cb02159bdac31cd77a0a32536be9",
+ "notas": "Peugeot 3008: os anúncios portugueses escritos \"Hybrid 145 e-DSC6\" (híbrido ligeiro do modelo novo) passam a ser reconhecidos quando se escolhe esse motor."
 }
