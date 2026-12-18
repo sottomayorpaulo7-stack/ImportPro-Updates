@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.17-1",
+ "versao": "2026.12.18-1",
  "pacote": "importpro.zip",
- "sha256": "a565c832a4a727d08bb4869b9dc585609674cb02159bdac31cd77a0a32536be9",
- "notas": "Peugeot 3008: os anúncios portugueses escritos \"Hybrid 145 e-DSC6\" (híbrido ligeiro do modelo novo) passam a ser reconhecidos quando se escolhe esse motor."
+ "sha256": "b8d6a0ec7191ea80855f1ed6cd5f3627bbb96f1c9a4ec02eb1f2b89207f38268",
+ "notas": "Anúncios com \"Airbags OK\" no título passam a ser marcados como acidentados (é o que os vendedores escrevem em carros batidos). Audi A3: novo motor a gás natural (g-tron) na lista e os \"40 e-tron\" contam como 40 TFSI e."
 }
