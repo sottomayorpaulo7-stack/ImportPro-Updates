@@ -1,6 +1,6 @@
 {
- "versao": "2026.12.18-1",
+ "versao": "2026.12.19-1",
  "pacote": "importpro.zip",
- "sha256": "b8d6a0ec7191ea80855f1ed6cd5f3627bbb96f1c9a4ec02eb1f2b89207f38268",
- "notas": "Anúncios com \"Airbags OK\" no título passam a ser marcados como acidentados (é o que os vendedores escrevem em carros batidos). Audi A3: novo motor a gás natural (g-tron) na lista e os \"40 e-tron\" contam como 40 TFSI e."
+ "sha256": "8a835bd1e052b0c9e461c7c717433e7d0fb4db23327d9b29c1896a30d4e4b0cf",
+ "notas": "Mercedes Classe C: as carrinhas a gasóleo escritas \"C 200 Station d\" no Standvirtual deixam de contar como o C 200 a gasolina."
 }
